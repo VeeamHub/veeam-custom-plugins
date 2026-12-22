@@ -3,6 +3,19 @@
   "schemaVersion": 1,
   "plugins": [
     {
+      "pluginId": "28023b32d86c4d8a87bf674070b7fa30",
+      "packageId": "Autodeploy.Vspc.SeedIso",
+      "name": "Autodeploy for VSPC",
+      "description": "Build, deploy and manage Veeam Software Appliances for your tenants: cloud-init configuration disks, whole Veeam infrastructures on your hypervisor, and appliance settings.",
+      "author": "Baptiste Tellier",
+      "repository": "BaptisteTellier/autodeploy-vspc",
+      "serviceHttpPort": 33271,
+      "signingCertificates": ["3BCC96FC6E4B32326CBC93383B35D0F7A97D83BC30E22E932EB5CD7A613C396A"],
+      "homepage": "https://github.com/BaptisteTellier/autodeploy-vspc#readme",
+      "minVspcVersion": "9.4",
+      "tags": ["deployment", "appliance", "automation"]
+    },
+    {
       "pluginId": "435de793e6f949a0874a8d8f11f3b3e1",
       "packageId": "PluginManager",
       "name": "Plugin Manager",

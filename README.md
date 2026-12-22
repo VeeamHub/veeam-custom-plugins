@@ -4,6 +4,7 @@ A Veeam Service Provider Console (VSPC) plugin for installing, updating and remo
 
 | Plugin | Description |
 | --- | --- |
+| [Autodeploy for VSPC](https://github.com/BaptisteTellier/autodeploy-vspc) | Build, deploy and manage Veeam Software Appliances for your tenants: cloud-init configuration disks, whole Veeam infrastructures on your hypervisor, and appliance settings. |
 | [Plugin Manager](https://github.com/VeeamHub/veeam-custom-plugins) | Install, update and remove VSPC plugins from this catalog. |
 | [Report Builder](https://github.com/VeeamHub/vspc-report-builder) | Build custom reports using VSPC REST API data. |
 
