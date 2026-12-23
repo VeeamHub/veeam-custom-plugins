@@ -16,6 +16,19 @@
       "tags": ["deployment", "appliance", "automation"]
     },
     {
+      "pluginId": "7a4c3e529d144f6bb7a152ae23c90d11",
+      "packageId": "VspcAutotaskPlugin",
+      "name": "Autotask PSA",
+      "description": "Connect VSPC to Autotask PSA: map companies, bill measured usage to Autotask contracts, and open and close Autotask tickets from VSPC alarms.",
+      "author": "Jared Olson",
+      "repository": "jolson-veeam/vspc-autotask-plugin",
+      "serviceHttpPort": 33847,
+      "signingCertificates": ["4B0E43087E571C9F09716F8977936B452279A009FF7B75259C9FDFE4A2C331C6"],
+      "homepage": "https://github.com/jolson-veeam/vspc-autotask-plugin#readme",
+      "minVspcVersion": "9.2",
+      "tags": ["psa", "ticketing", "billing"]
+    },
+    {
       "pluginId": "435de793e6f949a0874a8d8f11f3b3e1",
       "packageId": "PluginManager",
       "name": "Plugin Manager",
