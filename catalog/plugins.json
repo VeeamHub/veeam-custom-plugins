@@ -29,6 +29,45 @@
       "tags": ["psa", "ticketing", "billing"]
     },
     {
+      "pluginId": "9ae7856210ee49b39687c646ae42a2c1",
+      "packageId": "BaptisteTellier.Plugin.ConfigDrift",
+      "name": "Config Drift",
+      "description": "Notes what changes in the configuration of the managed Veeam Backup & Replication servers: jobs, infrastructure, security and restores, day by day, with the risky changes in front, a review, alarms, a comparison of two days and an export.",
+      "author": "Baptiste Tellier",
+      "repository": "BaptisteTellier/configdrift-vspc",
+      "serviceHttpPort": 33311,
+      "signingCertificates": ["6CA59A56C6213F0873058480E5BBBBA206CA4041CC712EFC55D7BD34C9971543"],
+      "homepage": "https://github.com/BaptisteTellier/configdrift-vspc#readme",
+      "minVspcVersion": "9.4",
+      "tags": ["monitoring", "configuration", "security"]
+    },
+    {
+      "pluginId": "25f7108c6ebc4927933d777b63e490dc",
+      "packageId": "BaptisteTellier.Plugin.HealthCheck",
+      "name": "Health Check Lite",
+      "description": "The essential health checks of the managed Veeam Backup & Replication servers, plus the results of VBR's own Security & Compliance Analyzer: score, recommendations, dashboard, report per tenant, schedule, alarms and e-mail.",
+      "author": "Baptiste Tellier",
+      "repository": "BaptisteTellier/healthcheck-vspc",
+      "serviceHttpPort": 33301,
+      "signingCertificates": ["DDCA72903C39B99F1DD7C1E2BDA85DF82431087A0C17C2D1D544479DDE1F4AAA"],
+      "homepage": "https://github.com/BaptisteTellier/healthcheck-vspc#readme",
+      "minVspcVersion": "9.4",
+      "tags": ["reporting", "monitoring", "health-check"]
+    },
+    {
+      "pluginId": "42b6e9202e6545a09894cd9a7ca90b54",
+      "packageId": "BaptisteTellier.Plugin.NotificationHub",
+      "name": "Notification Hub",
+      "description": "Send the alarms of VSPC to the tools of your team: Teams, Slack, PagerDuty, phones, webhooks and more, with rules per tenant, severity and kind of alarm, a history, and a message when the alarm is over.",
+      "author": "Baptiste Tellier",
+      "repository": "BaptisteTellier/notificationhub-vspc",
+      "serviceHttpPort": 33281,
+      "signingCertificates": ["31C44C004A0F76C59EF1B2BE4EC47531B961BDD6273CC1F544680126CB233637"],
+      "homepage": "https://github.com/BaptisteTellier/notificationhub-vspc#readme",
+      "minVspcVersion": "9.4",
+      "tags": ["notifications", "alarms", "integration"]
+    },
+    {
       "pluginId": "435de793e6f949a0874a8d8f11f3b3e1",
       "packageId": "PluginManager",
       "name": "Plugin Manager",
@@ -49,6 +88,19 @@
       "serviceHttpPort": 33261,
       "signingCertificates": ["170596C996DC06B3C1D402DA72E7AF0A3E7FBAAF8C45E0185E4DE51E3B7B9EC9"],
       "tags": ["reporting"]
+    },
+    {
+      "pluginId": "325cdeeaaf6843048acbcf19503d04ba",
+      "packageId": "BaptisteTellier.Plugin.VaultAdvisor",
+      "name": "Vault Advisor",
+      "description": "Finds the tenants with machines that have no second copy of their backups, estimates the size, revenue and margin of a copy in Veeam Data Cloud Vault, creates a PDF proposal, and follows the usage and quotas of the existing vaults.",
+      "author": "Baptiste Tellier",
+      "repository": "BaptisteTellier/vaultadvisor-vspc",
+      "serviceHttpPort": 33321,
+      "signingCertificates": ["FBF2DD5B4B31B8FB5B3C1D4C2FE813F0BCB83E5149C914F2D8F0C15AC8F00D5A"],
+      "homepage": "https://github.com/BaptisteTellier/vaultadvisor-vspc#readme",
+      "minVspcVersion": "9.4",
+      "tags": ["reporting", "storage", "vault"]
     }
   ]
 }
